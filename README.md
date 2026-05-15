@@ -104,7 +104,7 @@ I built a single-page report with **11 visuals**:
 ```
 
 ## 📁 Dashboard Snap / Demo
--
+-(https://github.com/animeshdas-data/SN-Corp-Sales-Dashboard/blob/main/SN%20Corp%20Sales%20Dashboard%20Snap.png)
 ---
 
 *This is part of my learning journey in data analytics. I'm open to feedback and suggestions — feel free to raise an issue or drop a comment! 😊*
